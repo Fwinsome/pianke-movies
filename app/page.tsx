@@ -6,6 +6,8 @@ import { movies, snapshotDate, uploaderStats, type MovieRecord } from "./data/mo
 const PAGE_SIZE = 36;
 
 const uploaderColors: Record<string, string> = {
+  哔哩哔哩电影: "#00a9d6",
+  Max放映厅: "#e55233",
   穿10号的莱奥: "#ff6b53",
   蓝光影视厅: "#4f75e7",
   D9放映室: "#8a63d2",
@@ -90,6 +92,7 @@ export default function Home() {
   }, [deferredQuery, sort, uploader]);
 
   const visibleMovies = filteredMovies.slice(0, visibleCount);
+  const bilibiliSearchUrl = `https://search.bilibili.com/all?keyword=${encodeURIComponent(query.trim())}`;
 
   function selectUploader(name: string) {
     setUploader(name);
@@ -192,6 +195,13 @@ export default function Home() {
           </label>
         </div>
 
+        {query.trim() && (
+          <div className="global-search-note">
+            <span>片库没有？不要停在这里。</span>
+            <a href={bilibiliSearchUrl} target="_blank" rel="noreferrer">去 B 站全站搜索“{query.trim()}” <ArrowIcon /></a>
+          </div>
+        )}
+
         <div className="filter-row" aria-label="按 UP 主筛选">
           <button type="button" className={uploader === "全部" ? "active" : ""} onClick={() => selectUploader("全部")}>全部</button>
           {uploaderStats.map((item) => (
@@ -215,8 +225,12 @@ export default function Home() {
           </>
         ) : (
           <div className="empty-state">
-            <p>这轮片库里没有搜到。</p>
-            <button type="button" onClick={() => { setQuery(""); selectUploader("全部"); }}>清空条件</button>
+            <p>这轮片库里没有搜到“{query.trim()}”。</p>
+            <span>可能暂时没有可确认的完整正片，也可能藏在未收录账号里。</span>
+            <div className="empty-state__actions">
+              <a href={bilibiliSearchUrl} target="_blank" rel="noreferrer">继续在 B 站全站搜索 <ArrowIcon /></a>
+              <button type="button" onClick={() => { setQuery(""); selectUploader("全部"); }}>清空条件</button>
+            </div>
           </div>
         )}
       </section>
