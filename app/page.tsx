@@ -2,6 +2,7 @@
 
 import { useDeferredValue, useMemo, useState } from "react";
 import { movies, snapshotDate, uploaderStats, type MovieRecord } from "./data/movies";
+import { movieBlurbs, normalizeMovieTitle } from "./data/blurbs";
 
 const PAGE_SIZE = 36;
 
@@ -39,6 +40,7 @@ function SearchIcon() {
 
 function MovieCard({ movie, index }: { movie: MovieRecord; index: number }) {
   const color = uploaderColors[movie.uploader] ?? "#777";
+  const blurb = movieBlurbs[normalizeMovieTitle(movie.title)];
   return (
     <article className="movie-card" style={{ "--uploader-color": color } as React.CSSProperties}>
       <div className="movie-card__topline">
@@ -50,6 +52,15 @@ function MovieCard({ movie, index }: { movie: MovieRecord; index: number }) {
         <h3>{movie.title}</h3>
         {movie.sourceTitle !== movie.title && (
           <p className="movie-card__source" title={movie.sourceTitle}>{movie.sourceTitle}</p>
+        )}
+        {blurb && (
+          <div className="movie-card__blurb">
+            <span>{blurb.kind}</span>
+            <p>{blurb.text}</p>
+            {blurb.sourceUrl && (
+              <a href={blurb.sourceUrl} target="_blank" rel="noreferrer" aria-label={`查看 ${movie.title} 的短句资料来源`}>资料 ↗</a>
+            )}
+          </div>
         )}
       </div>
       <div className="movie-card__footer">
@@ -80,7 +91,8 @@ export default function Home() {
   const filteredMovies = useMemo(() => {
     const filtered = movies.filter((movie) => {
       const matchesUploader = uploader === "全部" || movie.uploader === uploader;
-      const haystack = `${movie.title} ${movie.sourceTitle} ${movie.uploader} ${movie.year ?? ""} ${movie.bvid}`.toLowerCase();
+      const blurb = movieBlurbs[normalizeMovieTitle(movie.title)];
+      const haystack = `${movie.title} ${movie.sourceTitle} ${blurb?.text ?? ""} ${movie.uploader} ${movie.year ?? ""} ${movie.bvid}`.toLowerCase();
       return matchesUploader && (!deferredQuery || haystack.includes(deferredQuery));
     });
 
@@ -181,7 +193,7 @@ export default function Home() {
               type="search"
               value={query}
               onChange={(event) => { setQuery(event.target.value); setVisibleCount(PAGE_SIZE); }}
-              placeholder="搜索片名、年份、UP 主或 BV 号…"
+            placeholder="搜索片名、短句、年份、UP 主或 BV 号…"
             />
             {query && <button type="button" onClick={() => setQuery("")} aria-label="清空搜索">清除</button>}
           </label>
@@ -243,6 +255,7 @@ export default function Home() {
         <div className="method-grid">
           <p><strong>收录</strong>标题可确认、页面当前公开，并且账号以完整电影投稿为主的条目。</p>
           <p><strong>排除</strong>reaction、影视解说、预告/片段、整季剧集，以及片名或上映信息明显低可信的内容。</p>
+          <p><strong>短句</strong>综合公开剧情、观后感和投稿说明；“类型”标签表示资料不足时的倾向判断。</p>
           <p><strong>提醒</strong>本站只提供索引并跳转 B 站原视频。投稿可能因 UP 主或平台规则而变更、失效。</p>
         </div>
       </section>
