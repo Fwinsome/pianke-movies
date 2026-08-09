@@ -1,4 +1,4 @@
-// Generated from a Bilibili public-video snapshot on 2026-08-08.
+// Generated from a Bilibili public-video snapshot on 2026-08-09.
 // Source links remain on Bilibili; availability may change.
 
 export type MovieRecord = {
@@ -15,8 +15,60 @@ export type MovieRecord = {
   inferred: boolean;
 };
 
-export const snapshotDate = "2026-08-08";
+export const snapshotDate = "2026-08-09";
 export const movies: MovieRecord[] = [
+  {
+    "title": "布达佩斯大饭店 (2014)",
+    "sourceTitle": "正片",
+    "year": 2014,
+    "date": "2026-08-08",
+    "url": "https://www.bilibili.com/video/BV1hnuM6PENi",
+    "bvid": "BV1hnuM6PENi",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "错过了，遗憾吗？ (2026)",
+    "sourceTitle": "【错过了，遗憾吗？】你错过了我的喜欢",
+    "year": 2026,
+    "date": "2026-08-08",
+    "url": "https://www.bilibili.com/video/BV1X3MC6AExm",
+    "bvid": "BV1X3MC6AExm",
+    "uploader": "哔哩哔哩电影",
+    "uid": "15773384",
+    "uploaderUrl": "https://space.bilibili.com/15773384/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
+  {
+    "title": "独自赴死 (2024)",
+    "sourceTitle": "【4K超清完整版】独自赴死(2024)",
+    "year": 2024,
+    "date": "2026-08-08",
+    "url": "https://www.bilibili.com/video/BV1Keug6AEGs",
+    "bvid": "BV1Keug6AEGs",
+    "uploader": "D9放映室",
+    "uid": "3546908092009024",
+    "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "恐怖游轮 (2009)",
+    "sourceTitle": "Triangle (2009)",
+    "year": 2009,
+    "date": "2026-08-08",
+    "url": "https://www.bilibili.com/video/BV1WauM6dEd4",
+    "bvid": "BV1WauM6dEd4",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
   {
     "title": "506哨所",
     "sourceTitle": "【4K超清完整版】506哨所 (2008)",
@@ -44,6 +96,19 @@ export const movies: MovieRecord[] = [
     "inferred": false
   },
   {
+    "title": "离群索金 (2026)",
+    "sourceTitle": "【离群索金】 蓝光未删｜完整版",
+    "year": 2026,
+    "date": "2026-08-07",
+    "url": "https://www.bilibili.com/video/BV1NUuN6EEG1",
+    "bvid": "BV1NUuN6EEG1",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "蓝光",
+    "inferred": false
+  },
+  {
     "title": "迈克尔·杰克逊：巨星之路",
     "sourceTitle": "【迈克尔·杰克逊：巨星之路】全体起立！是MJ！",
     "year": null,
@@ -54,6 +119,19 @@ export const movies: MovieRecord[] = [
     "uid": "15773384",
     "uploaderUrl": "https://space.bilibili.com/15773384/upload/video",
     "quality": "公开投稿",
+    "inferred": false
+  },
+  {
+    "title": "猛尸一家亲 (2026)",
+    "sourceTitle": "【猛尸一家亲】 蓝光未删｜完整版",
+    "year": 2026,
+    "date": "2026-08-07",
+    "url": "https://www.bilibili.com/video/BV1EwuK6BEHi",
+    "bvid": "BV1EwuK6BEHi",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "蓝光",
     "inferred": false
   },
   {
@@ -6713,6 +6791,19 @@ export const movies: MovieRecord[] = [
     "inferred": false
   },
   {
+    "title": "八十天环游地球 (2021)",
+    "sourceTitle": "动画电影《八十天环游地球》改编自儒勒·凡尔纳科幻冒险小说，影片由萨缪尔·陶雷克斯（《鸽子也能上天堂》《神偷奶爸》系列短片）执导。",
+    "year": 2021,
+    "date": "2026-04-19",
+    "url": "https://www.bilibili.com/video/BV1hrdfBREK8",
+    "bvid": "BV1hrdfBREK8",
+    "uploader": "Max放映厅",
+    "uid": "2033591660",
+    "uploaderUrl": "https://space.bilibili.com/2033591660/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
+  {
     "title": "漫漫寻子路",
     "sourceTitle": "【漫漫寻子路】三百公里的无言父爱",
     "year": null,
@@ -9010,6 +9101,19 @@ export const movies: MovieRecord[] = [
     "uploader": "哔哩哔哩电影",
     "uid": "15773384",
     "uploaderUrl": "https://space.bilibili.com/15773384/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
+  {
+    "title": "宠宠特快 (2025)",
+    "sourceTitle": "法国动画《宠宠特快》当一列火车意外启动，车上只有几只家养动物时，这些动物才发现幕后黑手竟是一只心怀恶意的狐狸。。。。",
+    "year": 2025,
+    "date": "2026-02-26",
+    "url": "https://www.bilibili.com/video/BV1stA2zhEAJ",
+    "bvid": "BV1stA2zhEAJ",
+    "uploader": "Max放映厅",
+    "uid": "2033591660",
+    "uploaderUrl": "https://space.bilibili.com/2033591660/upload/video",
     "quality": "公开投稿",
     "inferred": false
   },
@@ -15272,27 +15376,27 @@ export const uploaderStats = [
   {
     "name": "哔哩哔哩电影",
     "uid": "15773384",
-    "count": 343
+    "count": 344
   },
   {
     "name": "穿10号的莱奥",
     "uid": "172508",
-    "count": 296
+    "count": 298
   },
   {
     "name": "Max放映厅",
     "uid": "2033591660",
-    "count": 175
+    "count": 177
   },
   {
     "name": "蓝光影视厅",
     "uid": "3690990393100766",
-    "count": 132
+    "count": 134
   },
   {
     "name": "D9放映室",
     "uid": "3546908092009024",
-    "count": 100
+    "count": 101
   },
   {
     "name": "风行女王",

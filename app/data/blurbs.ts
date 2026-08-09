@@ -1,4 +1,4 @@
-// Generated on 2026-08-08 from public movie summaries and audience reactions.
+// Generated on 2026-08-09 from public movie summaries and audience reactions.
 
 export type MovieBlurb = {
   text: string;
@@ -7422,6 +7422,62 @@ export const movieBlurbs: Record<string, MovieBlurb> = {
     "kind": "类型",
     "source": "片名与类型判断",
     "sourceUrl": null,
+    "rating": null
+  },
+  "恐怖游轮": {
+    "text": "游艇遇险后登上诡异邮轮，循环谜局越陷越深。",
+    "kind": "剧情",
+    "source": "英国文化协会公开剧情",
+    "sourceUrl": "https://filmsandfestivals.britishcouncil.org/projects/triangle",
+    "rating": null
+  },
+  "布达佩斯大饭店": {
+    "text": "传奇门童卷入遗产与谋杀案，华丽荒诞又伤感。",
+    "kind": "剧情",
+    "source": "Searchlight官方剧情",
+    "sourceUrl": "https://www.searchlightpictures.com/thegrandbudapesthotel/",
+    "rating": null
+  },
+  "独自赴死": {
+    "text": "失忆男子穿越丧尸荒野，在陌生女子帮助下寻找爱人。",
+    "kind": "剧情",
+    "source": "Myriad Pictures官方剧情",
+    "sourceUrl": "https://www.myriadpictures.com/ourmovies/die-alone/",
+    "rating": null
+  },
+  "猛尸一家亲": {
+    "text": "女子收留受创表弟，却引来步步逼近的超自然威胁。",
+    "kind": "剧情",
+    "source": "Rotten Tomatoes公开剧情",
+    "sourceUrl": "https://www.rottentomatoes.com/m/lockbox_2026",
+    "rating": null
+  },
+  "离群索金": {
+    "text": "暴雪封锁的哨所里，孤身女子与追金匪徒斗智求生。",
+    "kind": "剧情",
+    "source": "Rotten Tomatoes公开剧情",
+    "sourceUrl": "https://www.rottentomatoes.com/m/the_isolate_thief",
+    "rating": null
+  },
+  "八十天环游地球": {
+    "text": "胆小狨猴与贪财青蛙，为赢赌约踏上环球冒险。",
+    "kind": "剧情",
+    "source": "Cineuropa公开剧情",
+    "sourceUrl": "https://cineuropa.org/en/film/410730/",
+    "rating": null
+  },
+  "宠宠特快": {
+    "text": "浣熊小偷与警犬联手，拯救失控列车上的动物乘客。",
+    "kind": "剧情",
+    "source": "Disney+公开剧情",
+    "sourceUrl": "https://www.disneyplus.com/browse/entity-2cb786f2-7ae8-4ac6-851d-8b623f354a07",
+    "rating": null
+  },
+  "错过了,遗憾吗?": {
+    "text": "失恋女孩在多段关系中找回自我，也重新理解喜欢。",
+    "kind": "剧情",
+    "source": "B站投稿公开简介",
+    "sourceUrl": "https://www.bilibili.com/video/BV1X3MC6AExm",
     "rating": null
   }
 };
