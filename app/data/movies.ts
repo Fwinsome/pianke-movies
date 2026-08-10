@@ -1,4 +1,4 @@
-// Generated from a Bilibili public-video snapshot on 2026-08-09.
+// Generated from a Bilibili public-video snapshot on 2026-08-10.
 // Source links remain on Bilibili; availability may change.
 
 export type MovieRecord = {
@@ -15,8 +15,60 @@ export type MovieRecord = {
   inferred: boolean;
 };
 
-export const snapshotDate = "2026-08-09";
+export const snapshotDate = "2026-08-10";
 export const movies: MovieRecord[] = [
+  {
+    "title": "八犬传 (2024)",
+    "sourceTitle": "4K超清 【八犬传】 未删完整版",
+    "year": 2024,
+    "date": "2026-08-09",
+    "url": "https://www.bilibili.com/video/BV1VtuU6DECH",
+    "bvid": "BV1VtuU6DECH",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "霸王别姬 (1993)",
+    "sourceTitle": "正片",
+    "year": 1993,
+    "date": "2026-08-09",
+    "url": "https://www.bilibili.com/video/BV1a3uS6HE8t",
+    "bvid": "BV1a3uS6HE8t",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "东邪西毒：终极版 (2008)",
+    "sourceTitle": "终极版",
+    "year": 2008,
+    "date": "2026-08-09",
+    "url": "https://www.bilibili.com/video/BV1t9u16KE38",
+    "bvid": "BV1t9u16KE38",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "灵异拼图 (2004)",
+    "sourceTitle": "【4K超清完整版】灵异拼图 (2004)",
+    "year": 2004,
+    "date": "2026-08-09",
+    "url": "https://www.bilibili.com/video/BV1WAu26FEt9",
+    "bvid": "BV1WAu26FEt9",
+    "uploader": "D9放映室",
+    "uid": "3546908092009024",
+    "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
   {
     "title": "布达佩斯大饭店 (2014)",
     "sourceTitle": "正片",
@@ -1458,6 +1510,19 @@ export const movies: MovieRecord[] = [
     "uid": "3546908092009024",
     "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
     "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "你的名字。 (2016)",
+    "sourceTitle": "你的名字。 (2016)",
+    "year": 2016,
+    "date": "2026-07-20",
+    "url": "https://www.bilibili.com/video/BV1Z3KU6DEoV",
+    "bvid": "BV1Z3KU6DEoV",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
     "inferred": false
   },
   {
@@ -15381,7 +15446,7 @@ export const uploaderStats = [
   {
     "name": "穿10号的莱奥",
     "uid": "172508",
-    "count": 298
+    "count": 301
   },
   {
     "name": "Max放映厅",
@@ -15391,12 +15456,12 @@ export const uploaderStats = [
   {
     "name": "蓝光影视厅",
     "uid": "3690990393100766",
-    "count": 134
+    "count": 135
   },
   {
     "name": "D9放映室",
     "uid": "3546908092009024",
-    "count": 101
+    "count": 102
   },
   {
     "name": "风行女王",

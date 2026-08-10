@@ -1,4 +1,4 @@
-// Generated on 2026-08-09 from public movie summaries and audience reactions.
+// Generated on 2026-08-10 from public movie summaries and audience reactions.
 
 export type MovieBlurb = {
   text: string;
@@ -7478,6 +7478,41 @@ export const movieBlurbs: Record<string, MovieBlurb> = {
     "kind": "剧情",
     "source": "B站投稿公开简介",
     "sourceUrl": "https://www.bilibili.com/video/BV1X3MC6AExm",
+    "rating": null
+  },
+  "霸王别姬": {
+    "text": "两位京剧伶人的爱恨沉浮，被大时代反复撕扯。",
+    "kind": "剧情",
+    "source": "香港电影资料馆公开剧情",
+    "sourceUrl": "https://www.filmarchive.gov.hk/sc/web/hkfa/pe-event-2023-fmc-fs-film01.html",
+    "rating": null
+  },
+  "东邪西毒终极版": {
+    "text": "大漠侠客各怀旧伤，诗意独白胜过刀光剑影。",
+    "kind": "剧情",
+    "source": "香港电影资料馆公开剧情",
+    "sourceUrl": "https://www.filmarchive.gov.hk/tc/web/hkfa/pe-event-2017-13-1-4.html",
+    "rating": null
+  },
+  "你的名字。": {
+    "text": "少男少女梦中互换身体，跨越时空寻找彼此。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BD%A0%E7%9A%84%E5%90%8D%E5%AD%97%E3%80%82",
+    "rating": null
+  },
+  "八犬传": {
+    "text": "八犬士奇幻征战，与作家马琴的创作人生交错。",
+    "kind": "剧情",
+    "source": "电影官方网站公开剧情",
+    "sourceUrl": "https://www.hakkenden.jp/",
+    "rating": null
+  },
+  "灵异拼图": {
+    "text": "丧子母亲发现孩子被世界抹去，执意追查真相。",
+    "kind": "剧情",
+    "source": "B站投稿公开简介",
+    "sourceUrl": "https://www.bilibili.com/video/BV1WAu26FEt9",
     "rating": null
   }
 };
