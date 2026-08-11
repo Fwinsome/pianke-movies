@@ -18,6 +18,32 @@ export type MovieRecord = {
 export const snapshotDate = "2026-08-11";
 export const movies: MovieRecord[] = [
   {
+    "title": "热血高校 (2007)",
+    "sourceTitle": "正片4K（校高血热）",
+    "year": 2007,
+    "date": "2026-08-11",
+    "url": "https://www.bilibili.com/video/BV17Juq6tE7E",
+    "bvid": "BV17Juq6tE7E",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "热血高校2 (2009)",
+    "sourceTitle": "正片4K（2校高血热）",
+    "year": 2009,
+    "date": "2026-08-11",
+    "url": "https://www.bilibili.com/video/BV18quz6XEkj",
+    "bvid": "BV18quz6XEkj",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
     "title": "爱的暂停键 (2024)",
     "sourceTitle": "爱的暂停键 (2024)",
     "year": 2024,
@@ -81,6 +107,19 @@ export const movies: MovieRecord[] = [
     "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
     "quality": "4K",
     "inferred": false
+  },
+  {
+    "title": "唐人街探案2 (2018)",
+    "sourceTitle": "正片4K（2案探街人唐）",
+    "year": 2018,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1Vkuo6VEh3",
+    "bvid": "BV1Vkuo6VEh3",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
   },
   {
     "title": "王者归来 (2024)",
@@ -236,6 +275,19 @@ export const movies: MovieRecord[] = [
     "uid": "172508",
     "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
     "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "我的野蛮女友 (2001)",
+    "sourceTitle": "正片4K（友女蛮野的我）",
+    "year": 2001,
+    "date": "2026-08-08",
+    "url": "https://www.bilibili.com/video/BV1kxuV6NEqQ",
+    "bvid": "BV1kxuV6NEqQ",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
     "inferred": true
   },
   {
@@ -408,6 +460,45 @@ export const movies: MovieRecord[] = [
     "inferred": false
   },
   {
+    "title": "蚁人2：黄蜂女现身 (2018)",
+    "sourceTitle": "正片4K(身现女蜂黄：2人蚁 ）",
+    "year": 2018,
+    "date": "2026-08-06",
+    "url": "https://www.bilibili.com/video/BV1RguJ6zEBC",
+    "bvid": "BV1RguJ6zEBC",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "月球 (2009)",
+    "sourceTitle": "正片4K（球月）",
+    "year": 2009,
+    "date": "2026-08-06",
+    "url": "https://www.bilibili.com/video/BV1Deux67E3d",
+    "bvid": "BV1Deux67E3d",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "这个男人来自地球 (2007)",
+    "sourceTitle": "正片4K（球地自来人男个这）",
+    "year": 2007,
+    "date": "2026-08-06",
+    "url": "https://www.bilibili.com/video/BV1Xtux6HEc7",
+    "bvid": "BV1Xtux6HEc7",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
     "title": "害虫横行",
     "sourceTitle": "【4K超清完整版】害虫横行 (2009)",
     "year": 2009,
@@ -432,6 +523,19 @@ export const movies: MovieRecord[] = [
     "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
     "quality": "4K",
     "inferred": false
+  },
+  {
+    "title": "唐人街探案 (2015)",
+    "sourceTitle": "正片（1案探街人唐）",
+    "year": 2015,
+    "date": "2026-08-05",
+    "url": "https://www.bilibili.com/video/BV1EfMk6GERm",
+    "bvid": "BV1EfMk6GERm",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
   },
   {
     "title": "我是传奇 (2007)",
@@ -473,6 +577,45 @@ export const movies: MovieRecord[] = [
     "inferred": false
   },
   {
+    "title": "闪电侠 (2023)",
+    "sourceTitle": "正片4K（侠电闪）",
+    "year": 2023,
+    "date": "2026-08-04",
+    "url": "https://www.bilibili.com/video/BV1xRMq6zEjV",
+    "bvid": "BV1xRMq6zEjV",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "玩具总动员3 (2010)",
+    "sourceTitle": "正片（员动总具玩3)",
+    "year": 2010,
+    "date": "2026-08-04",
+    "url": "https://www.bilibili.com/video/BV1hsuc67ERC",
+    "bvid": "BV1hsuc67ERC",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "玩具总动员4 (2019)",
+    "sourceTitle": "正片（员动总具玩4)",
+    "year": 2019,
+    "date": "2026-08-04",
+    "url": "https://www.bilibili.com/video/BV1TnuP6mEAY",
+    "bvid": "BV1TnuP6mEAY",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
     "title": "星期二",
     "sourceTitle": "4K超清 【星期二】 未删完整版",
     "year": null,
@@ -484,6 +627,45 @@ export const movies: MovieRecord[] = [
     "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
     "quality": "4K",
     "inferred": false
+  },
+  {
+    "title": "银河护卫队 (2014)",
+    "sourceTitle": "正片4K（1队卫护河银 )",
+    "year": 2014,
+    "date": "2026-08-04",
+    "url": "https://www.bilibili.com/video/BV17FuP6wEKt",
+    "bvid": "BV17FuP6wEKt",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "银河护卫队2 (2017)",
+    "sourceTitle": "正片4K（2队卫护河银)",
+    "year": 2017,
+    "date": "2026-08-04",
+    "url": "https://www.bilibili.com/video/BV1RnuA6ZEmP",
+    "bvid": "BV1RnuA6ZEmP",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "银河护卫队3 (2023)",
+    "sourceTitle": "正片4K（3队卫护河银）",
+    "year": 2023,
+    "date": "2026-08-04",
+    "url": "https://www.bilibili.com/video/BV1mBuA6jEFJ",
+    "bvid": "BV1mBuA6jEFJ",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
   },
   {
     "title": "爱尔兰人 (2019)",
@@ -525,6 +707,19 @@ export const movies: MovieRecord[] = [
     "inferred": false
   },
   {
+    "title": "查理和巧克力工厂 (2005)",
+    "sourceTitle": "正片（厂工力克巧和理查）",
+    "year": 2005,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1WxMX6yEHE",
+    "bvid": "BV1WxMX6yEHE",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
     "title": "地狱游乐园",
     "sourceTitle": "【4K超清完整版】地狱游乐园 (2018)",
     "year": 2018,
@@ -549,6 +744,19 @@ export const movies: MovieRecord[] = [
     "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
     "quality": "4K",
     "inferred": false
+  },
+  {
+    "title": "放牛班的春天 (2004)",
+    "sourceTitle": "正片（天春的班牛放）",
+    "year": 2004,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1ntMD6vE77",
+    "bvid": "BV1ntMD6vE77",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
   },
   {
     "title": "降临 (2016)",
@@ -614,6 +822,71 @@ export const movies: MovieRecord[] = [
     "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
     "quality": "4K",
     "inferred": false
+  },
+  {
+    "title": "玩具总动员 (1995)",
+    "sourceTitle": "正片（员动总具玩1）",
+    "year": 1995,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1LCMX6AEN6",
+    "bvid": "BV1LCMX6AEN6",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "玩具总动员2 (1999)",
+    "sourceTitle": "正片（员动总具玩2）",
+    "year": 1999,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1A3Md6QE1v",
+    "bvid": "BV1A3Md6QE1v",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "小鬼当家 (1990)",
+    "sourceTitle": "正片（家当鬼小1）",
+    "year": 1990,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1ZJM96qE5i",
+    "bvid": "BV1ZJM96qE5i",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "小鬼当家2 (1992)",
+    "sourceTitle": "正片（家当鬼小2）",
+    "year": 1992,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV19tM96wE6d",
+    "bvid": "BV19tM96wE6d",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "蜘蛛侠：平行宇宙 (2018)",
+    "sourceTitle": "正片4K（宙宇行平 侠蛛蜘）",
+    "year": 2018,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1LXMo6kEDe",
+    "bvid": "BV1LXMo6kEDe",
+    "uploader": "纯愛视界",
+    "uid": "452641300",
+    "uploaderUrl": "https://space.bilibili.com/452641300/upload/video",
+    "quality": "4K",
+    "inferred": true
   },
   {
     "title": "阿瓦隆",
@@ -15633,5 +15906,10 @@ export const uploaderStats = [
     "name": "4K超清观影室",
     "uid": "285855896",
     "count": 30
+  },
+  {
+    "name": "纯愛视界",
+    "uid": "452641300",
+    "count": 21
   }
 ];

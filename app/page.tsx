@@ -3,6 +3,7 @@
 import { useDeferredValue, useMemo, useState } from "react";
 import { movies, snapshotDate, uploaderStats, type MovieRecord } from "./data/movies";
 import { movieBlurbs, normalizeMovieTitle } from "./data/blurbs";
+import { getMovieAccess, type MovieAccess } from "./data/access";
 
 const PAGE_SIZE = 36;
 
@@ -15,6 +16,13 @@ const uploaderColors: Record<string, string> = {
   风行女王: "#dc9b2e",
   人人影视字幕: "#2f9d76",
   "4K超清观影室": "#d95678",
+  纯愛视界: "#b84d8b",
+};
+
+const accessLabels: Record<MovieAccess, string> = {
+  free: "免费直看",
+  vip: "需大会员",
+  unknown: "权限待确认",
 };
 
 function normalizedTitle(title: string) {
@@ -41,11 +49,15 @@ function SearchIcon() {
 function MovieCard({ movie, index }: { movie: MovieRecord; index: number }) {
   const color = uploaderColors[movie.uploader] ?? "#777";
   const blurb = movieBlurbs[normalizeMovieTitle(movie.title)];
+  const movieAccess = getMovieAccess(movie.bvid);
   return (
     <article className="movie-card" style={{ "--uploader-color": color } as React.CSSProperties}>
       <div className="movie-card__topline">
         <span className="movie-card__number">{String(index + 1).padStart(3, "0")}</span>
-        <span className={`quality quality--${movie.quality.toLowerCase()}`}>{movie.quality}</span>
+        <div className="movie-card__tags">
+          <span className={`access-badge access-badge--${movieAccess}`}>{accessLabels[movieAccess]}</span>
+          <span className={`quality quality--${movie.quality.toLowerCase()}`}>{movie.quality}</span>
+        </div>
       </div>
       <div className="movie-card__body">
         <p className="movie-card__eyebrow">{movie.year ?? "年份未标"}</p>
@@ -79,6 +91,7 @@ function MovieCard({ movie, index }: { movie: MovieRecord; index: number }) {
 export default function Home() {
   const [query, setQuery] = useState("");
   const [uploader, setUploader] = useState("全部");
+  const [accessFilter, setAccessFilter] = useState<"all" | MovieAccess>("all");
   const [sort, setSort] = useState("newest");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query.trim().toLowerCase());
@@ -88,12 +101,19 @@ export default function Home() {
     [],
   );
 
+  const accessCounts = useMemo(() => movies.reduce((counts, movie) => {
+    counts[getMovieAccess(movie.bvid)] += 1;
+    return counts;
+  }, { free: 0, vip: 0, unknown: 0 }), []);
+
   const filteredMovies = useMemo(() => {
     const filtered = movies.filter((movie) => {
       const matchesUploader = uploader === "全部" || movie.uploader === uploader;
+      const movieAccess = getMovieAccess(movie.bvid);
+      const matchesAccess = accessFilter === "all" || movieAccess === accessFilter;
       const blurb = movieBlurbs[normalizeMovieTitle(movie.title)];
-      const haystack = `${movie.title} ${movie.sourceTitle} ${blurb?.text ?? ""} ${movie.uploader} ${movie.year ?? ""} ${movie.bvid}`.toLowerCase();
-      return matchesUploader && (!deferredQuery || haystack.includes(deferredQuery));
+      const haystack = `${movie.title} ${movie.sourceTitle} ${blurb?.text ?? ""} ${movie.uploader} ${movie.year ?? ""} ${movie.bvid} ${accessLabels[movieAccess]}`.toLowerCase();
+      return matchesUploader && matchesAccess && (!deferredQuery || haystack.includes(deferredQuery));
     });
 
     return [...filtered].sort((a, b) => {
@@ -101,13 +121,18 @@ export default function Home() {
       if (sort === "oldest") return a.date.localeCompare(b.date);
       return b.date.localeCompare(a.date);
     });
-  }, [deferredQuery, sort, uploader]);
+  }, [accessFilter, deferredQuery, sort, uploader]);
 
   const visibleMovies = filteredMovies.slice(0, visibleCount);
   const bilibiliSearchUrl = `https://search.bilibili.com/all?keyword=${encodeURIComponent(query.trim())}`;
 
   function selectUploader(name: string) {
     setUploader(name);
+    setVisibleCount(PAGE_SIZE);
+  }
+
+  function selectAccess(value: "all" | MovieAccess) {
+    setAccessFilter(value);
     setVisibleCount(PAGE_SIZE);
   }
 
@@ -147,8 +172,9 @@ export default function Home() {
           <div className="ticket-stub">ADMIT ONE</div>
           <div className="ticket-main">
             <div className="ticket-row"><span>公开投稿</span><strong>{movies.length}</strong></div>
-            <div className="ticket-row"><span>不同片名</span><strong>{uniqueTitleCount}</strong></div>
-            <div className="ticket-row"><span>相似 UP 主</span><strong>{uploaderStats.length}</strong></div>
+            <div className="ticket-row"><span>免费直看</span><strong>{accessCounts.free}</strong></div>
+            <div className="ticket-row"><span>需大会员</span><strong>{accessCounts.vip}</strong></div>
+            <div className="ticket-row"><span>不同片名 / UP 主</span><strong>{uniqueTitleCount} / {uploaderStats.length}</strong></div>
             <p>仅做索引 · 不存储视频</p>
           </div>
         </div>
@@ -223,6 +249,16 @@ export default function Home() {
           ))}
         </div>
 
+        <div className="access-filter" aria-label="按观看权限筛选">
+          <span>观看权限</span>
+          <button type="button" className={accessFilter === "all" ? "active" : ""} onClick={() => selectAccess("all")}>全部 <b>{movies.length}</b></button>
+          <button type="button" className={accessFilter === "free" ? "active free" : "free"} onClick={() => selectAccess("free")}>免费直看 <b>{accessCounts.free}</b></button>
+          <button type="button" className={accessFilter === "vip" ? "active vip" : "vip"} onClick={() => selectAccess("vip")}>需大会员 <b>{accessCounts.vip}</b></button>
+          {accessCounts.unknown > 0 && (
+            <button type="button" className={accessFilter === "unknown" ? "active" : ""} onClick={() => selectAccess("unknown")}>待确认 <b>{accessCounts.unknown}</b></button>
+          )}
+        </div>
+
         {visibleMovies.length > 0 ? (
           <>
             <div className="movie-grid">
@@ -241,7 +277,7 @@ export default function Home() {
             <span>可能暂时没有可确认的完整正片，也可能藏在未收录账号里。</span>
             <div className="empty-state__actions">
               <a href={bilibiliSearchUrl} target="_blank" rel="noreferrer">继续在 B 站全站搜索 <ArrowIcon /></a>
-              <button type="button" onClick={() => { setQuery(""); selectUploader("全部"); }}>清空条件</button>
+              <button type="button" onClick={() => { setQuery(""); selectUploader("全部"); selectAccess("all"); }}>清空条件</button>
             </div>
           </div>
         )}
@@ -256,7 +292,7 @@ export default function Home() {
           <p><strong>收录</strong>标题可确认、页面当前公开，并且账号以完整电影投稿为主的条目。</p>
           <p><strong>排除</strong>reaction、影视解说、预告/片段、整季剧集，以及片名或上映信息明显低可信的内容。</p>
           <p><strong>短句</strong>综合公开剧情、观后感和投稿说明；“类型”标签表示资料不足时的倾向判断。</p>
-          <p><strong>提醒</strong>本站只提供索引并跳转 B 站原视频。投稿可能因 UP 主或平台规则而变更、失效。</p>
+          <p><strong>权限</strong>“免费直看”和“需大会员”按当前 B 站视频权限标注，后续可能随平台规则变化。</p>
         </div>
       </section>
 

@@ -7591,5 +7591,117 @@ export const movieBlurbs: Record<string, MovieBlurb> = {
     "source": "B站投稿公开简介",
     "sourceUrl": "https://www.bilibili.com/video/BV1kkud6WEbU",
     "rating": null
+  },
+  "热血高校": {
+    "text": "转校生闯入不良少年修罗场，拳拳到肉又热血张扬。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%86%B1%E8%A1%80%E9%AB%98%E6%A0%A1",
+    "rating": null
+  },
+  "热血高校2": {
+    "text": "铃兰迎战宿敌凤仙，群像与大规模群架更加酣畅。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%86%B1%E8%A1%80%E9%AB%98%E6%A0%A12",
+    "rating": null
+  },
+  "唐人街探案": {
+    "text": "落魄警察与天才少年联手，在曼谷笑闹追凶。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E8%A1%97%E6%8E%A2%E6%A1%88",
+    "rating": null
+  },
+  "唐人街探案2": {
+    "text": "纽约悬案牵出全球侦探竞赛，喜剧与推理并行。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E8%A1%97%E6%8E%A2%E6%A1%882",
+    "rating": null
+  },
+  "我的野蛮女友": {
+    "text": "笨拙大学生遇上强势女孩，笑闹背后藏着温柔。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%88%91%E7%9A%84%E9%87%8E%E8%9B%AE%E5%A5%B3%E5%8F%8B",
+    "rating": null
+  },
+  "月球": {
+    "text": "月球基地独守三年的工人，逐渐怀疑自己的身份。",
+    "kind": "剧情",
+    "source": "英文维基百科公开剧情",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moon_(2009_film)",
+    "rating": null
+  },
+  "这个男人来自地球": {
+    "text": "一场告别聚会变成思想实验，纯对白也能步步紧逼。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%BF%99%E4%B8%AA%E7%94%B7%E4%BA%BA%E6%9D%A5%E8%87%AA%E5%9C%B0%E7%90%83",
+    "rating": null
+  },
+  "蚁人2黄蜂女现身": {
+    "text": "蚁人身陷家庭与英雄责任，量子冒险轻松热闹。",
+    "kind": "剧情",
+    "source": "Marvel官方剧情",
+    "sourceUrl": "https://www.marvel.com/movies/ant-man-and-the-wasp",
+    "rating": null
+  },
+  "闪电侠": {
+    "text": "闪电侠试图改写过往，却让多个世界陷入碰撞。",
+    "kind": "剧情",
+    "source": "Warner Bros.官方剧情",
+    "sourceUrl": "https://www.warnerbros.com/movies/flash",
+    "rating": null
+  },
+  "银河护卫队": {
+    "text": "一群宇宙边缘人被迫组队，嘴炮与热血一样上头。",
+    "kind": "剧情",
+    "source": "Marvel官方剧情",
+    "sourceUrl": "https://www.marvel.com/movies/guardians-of-the-galaxy",
+    "rating": null
+  },
+  "银河护卫队2": {
+    "text": "星爵寻找身世答案，团队在亲情考验中继续闹腾。",
+    "kind": "剧情",
+    "source": "Marvel官方剧情",
+    "sourceUrl": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-2",
+    "rating": null
+  },
+  "银河护卫队3": {
+    "text": "护卫队为火箭浣熊背水一战，笑泪与告别都很浓。",
+    "kind": "剧情",
+    "source": "Marvel官方剧情",
+    "sourceUrl": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-3",
+    "rating": null
+  },
+  "蜘蛛侠平行宇宙": {
+    "text": "迈尔斯穿越多重宇宙成长，视觉风格大胆又热血。",
+    "kind": "剧情",
+    "source": "Sony Pictures官方剧情",
+    "sourceUrl": "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+    "rating": null
+  },
+  "查理和巧克力工厂": {
+    "text": "贫穷男孩走进奇幻糖果工厂，童趣中带一丝暗黑。",
+    "kind": "剧情",
+    "source": "中文维基百科公开剧情",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E5%92%8C%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B7%A5%E5%8E%82",
+    "rating": null
+  },
+  "小鬼当家": {
+    "text": "小男孩独守大宅智斗笨贼，节日氛围轻松欢乐。",
+    "kind": "剧情",
+    "source": "英文维基百科公开剧情",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Home_Alone",
+    "rating": null
+  },
+  "小鬼当家2": {
+    "text": "凯文误闯纽约再遇笨贼，笑料升级也更加温情。",
+    "kind": "剧情",
+    "source": "英文维基百科公开剧情",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+    "rating": null
   }
 };

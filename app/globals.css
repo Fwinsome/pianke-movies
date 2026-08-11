@@ -95,7 +95,7 @@ a { color: inherit; text-decoration: none; }
   color: #fff9ef;
   display: grid;
   grid-template-columns: 56px 1fr;
-  min-height: 300px;
+  min-height: 340px;
   transform: rotate(2deg);
 }
 .ticket-stub { align-items: center; border-right: 1px dashed rgba(255,255,255,.65); display: flex; font-family: var(--font-geist-mono), monospace; font-size: 10px; justify-content: center; letter-spacing: .18em; text-orientation: mixed; writing-mode: vertical-rl; }
@@ -155,6 +155,14 @@ a { color: inherit; text-decoration: none; }
 .filter-row button span { font-family: var(--font-geist-mono), monospace; margin-left: 6px; opacity: .7; }
 .filter-row button:hover, .filter-row button.active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 
+.access-filter { align-items: center; display: flex; gap: 8px; margin: -18px 0 34px; overflow-x: auto; padding: 2px 0 8px; }
+.access-filter > span { color: var(--muted); flex: 0 0 auto; font-size: 11px; margin-right: 3px; }
+.access-filter button { background: transparent; border: 1px solid var(--line); border-radius: 3px; color: var(--muted); cursor: pointer; flex: 0 0 auto; font-size: 12px; padding: 9px 12px; }
+.access-filter button b { font-family: var(--font-geist-mono), monospace; font-size: 10px; font-weight: 500; margin-left: 6px; opacity: .7; }
+.access-filter button:hover, .access-filter button.active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.access-filter button.free.active { background: #25785d; border-color: #25785d; }
+.access-filter button.vip.active { background: #a9552e; border-color: #a9552e; }
+
 .movie-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .movie-card { border: 1px solid var(--line); border-bottom: 0; border-right: 0; display: flex; flex-direction: column; min-height: 365px; padding: 24px; position: relative; }
 .movie-card:nth-child(3n) { border-right: 1px solid var(--line); }
@@ -163,6 +171,11 @@ a { color: inherit; text-decoration: none; }
 .movie-card:hover::after { transform: scaleX(1); }
 .movie-card__topline { align-items: center; display: flex; justify-content: space-between; }
 .movie-card__number { color: #999187; font-family: var(--font-geist-mono), monospace; font-size: 10px; }
+.movie-card__tags { align-items: center; display: flex; gap: 6px; }
+.access-badge { border-radius: 99px; font-size: 10px; font-weight: 650; padding: 5px 9px; }
+.access-badge--free { background: #d8eadf; color: #1c654c; }
+.access-badge--vip { background: #f0d9cb; color: #8b3f20; }
+.access-badge--unknown { background: #ddd8d0; color: #656059; }
 .quality { border: 1px solid var(--line); border-radius: 99px; color: var(--muted); font-size: 10px; padding: 4px 8px; }
 .quality--4k { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .quality--蓝光 { background: var(--blue); border-color: var(--blue); color: white; }
