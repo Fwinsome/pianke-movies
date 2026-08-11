@@ -1,4 +1,4 @@
-// Generated from a Bilibili public-video snapshot on 2026-08-10.
+// Generated from a Bilibili public-video snapshot on 2026-08-11.
 // Source links remain on Bilibili; availability may change.
 
 export type MovieRecord = {
@@ -15,8 +15,125 @@ export type MovieRecord = {
   inferred: boolean;
 };
 
-export const snapshotDate = "2026-08-10";
+export const snapshotDate = "2026-08-11";
 export const movies: MovieRecord[] = [
+  {
+    "title": "爱的暂停键 (2024)",
+    "sourceTitle": "爱的暂停键 (2024)",
+    "year": 2024,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1VBuR6MEag",
+    "bvid": "BV1VBuR6MEag",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
+  {
+    "title": "本杰明·巴顿奇事 (2008)",
+    "sourceTitle": "正片",
+    "year": 2008,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1HpuR6EEJq",
+    "bvid": "BV1HpuR6EEJq",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
+  },
+  {
+    "title": "海墓寻龙 (2026)",
+    "sourceTitle": "【海墓寻龙】深海盗墓会见龙王？",
+    "year": 2026,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1iKub6PEgB",
+    "bvid": "BV1iKub6PEgB",
+    "uploader": "哔哩哔哩电影",
+    "uid": "15773384",
+    "uploaderUrl": "https://space.bilibili.com/15773384/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
+  {
+    "title": "荆棘天堂 (2024)",
+    "sourceTitle": "4K超清 【荆棘天堂】 未删完整版",
+    "year": 2024,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1y6ud6REtR",
+    "bvid": "BV1y6ud6REtR",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "澎堤池 (2008)",
+    "sourceTitle": "【4K超清完整版】澎堤池 (2008)",
+    "year": 2008,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1kkud6WEbU",
+    "bvid": "BV1kkud6WEbU",
+    "uploader": "D9放映室",
+    "uid": "3546908092009024",
+    "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "王者归来 (2024)",
+    "sourceTitle": "4K超清 【王者归来】 未删完整版",
+    "year": 2024,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1Jhuo6DEQr",
+    "bvid": "BV1Jhuo6DEQr",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "4K",
+    "inferred": true
+  },
+  {
+    "title": "我的阳光 (2024)",
+    "sourceTitle": "4K超清 【我的阳光】 未删完整版",
+    "year": 2024,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1Jhuo6DEoP",
+    "bvid": "BV1Jhuo6DEoP",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "我生活的两个世界 (2024)",
+    "sourceTitle": "4K超清 【我生活的两个世界】 未删完整版",
+    "year": 2024,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV1nhuo6DEER",
+    "bvid": "BV1nhuo6DEER",
+    "uploader": "蓝光影视厅",
+    "uid": "3690990393100766",
+    "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
+    "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "幼儿园大作战 (2026)",
+    "sourceTitle": "【幼儿园大作战】卷孩子卷进监狱？",
+    "year": 2026,
+    "date": "2026-08-10",
+    "url": "https://www.bilibili.com/video/BV18vMk6ZEsy",
+    "bvid": "BV18vMk6ZEsy",
+    "uploader": "哔哩哔哩电影",
+    "uid": "15773384",
+    "uploaderUrl": "https://space.bilibili.com/15773384/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
   {
     "title": "八犬传 (2024)",
     "sourceTitle": "4K超清 【八犬传】 未删完整版",
@@ -367,6 +484,19 @@ export const movies: MovieRecord[] = [
     "uploaderUrl": "https://space.bilibili.com/3690990393100766/upload/video",
     "quality": "4K",
     "inferred": false
+  },
+  {
+    "title": "爱尔兰人 (2019)",
+    "sourceTitle": "听说你刷房子了 (2019)",
+    "year": 2019,
+    "date": "2026-08-03",
+    "url": "https://www.bilibili.com/video/BV1aTMX6oE9M",
+    "bvid": "BV1aTMX6oE9M",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": true
   },
   {
     "title": "爱乐之城 (2016)",
@@ -798,6 +928,19 @@ export const movies: MovieRecord[] = [
     "inferred": false
   },
   {
+    "title": "寄生虫 (2019)",
+    "sourceTitle": "寄生虫 (2019)",
+    "year": 2019,
+    "date": "2026-07-26",
+    "url": "https://www.bilibili.com/video/BV14W3E6fEuD",
+    "bvid": "BV14W3E6fEuD",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
+    "inferred": false
+  },
+  {
     "title": "飓风营救",
     "sourceTitle": "【4K超清完整版】飓风营救 (2008)",
     "year": 2008,
@@ -964,6 +1107,19 @@ export const movies: MovieRecord[] = [
     "uid": "3546908092009024",
     "uploaderUrl": "https://space.bilibili.com/3546908092009024/upload/video",
     "quality": "4K",
+    "inferred": false
+  },
+  {
+    "title": "你与我 (2022)",
+    "sourceTitle": "너와 나 (2022)",
+    "year": 2022,
+    "date": "2026-07-25",
+    "url": "https://www.bilibili.com/video/BV1kE3g6cEAj",
+    "bvid": "BV1kE3g6cEAj",
+    "uploader": "穿10号的莱奥",
+    "uid": "172508",
+    "uploaderUrl": "https://space.bilibili.com/172508/upload/video",
+    "quality": "公开投稿",
     "inferred": false
   },
   {
@@ -15441,12 +15597,12 @@ export const uploaderStats = [
   {
     "name": "哔哩哔哩电影",
     "uid": "15773384",
-    "count": 344
+    "count": 346
   },
   {
     "name": "穿10号的莱奥",
     "uid": "172508",
-    "count": 301
+    "count": 306
   },
   {
     "name": "Max放映厅",
@@ -15456,12 +15612,12 @@ export const uploaderStats = [
   {
     "name": "蓝光影视厅",
     "uid": "3690990393100766",
-    "count": 135
+    "count": 139
   },
   {
     "name": "D9放映室",
     "uid": "3546908092009024",
-    "count": 102
+    "count": 103
   },
   {
     "name": "风行女王",

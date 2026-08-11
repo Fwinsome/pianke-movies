@@ -1,4 +1,4 @@
-// Generated on 2026-08-10 from public movie summaries and audience reactions.
+// Generated on 2026-08-11 from public movie summaries and audience reactions.
 
 export type MovieBlurb = {
   text: string;
@@ -7513,6 +7513,83 @@ export const movieBlurbs: Record<string, MovieBlurb> = {
     "kind": "剧情",
     "source": "B站投稿公开简介",
     "sourceUrl": "https://www.bilibili.com/video/BV1WAu26FEt9",
+    "rating": null
+  },
+  "幼儿园大作战": {
+    "text": "两位父亲争抢精英幼儿园名额，育儿焦虑闹成笑战。",
+    "kind": "剧情",
+    "source": "Apple TV公开剧情",
+    "sourceUrl": "https://tv.apple.com/tw/movie/%E5%B9%BC%E7%A8%9A%E5%9C%92%E7%88%AD%E9%9C%B8%E6%88%B0/umc.cmc.50qpodkv2ei3qdjukogozm6uu",
+    "rating": null
+  },
+  "海墓寻龙": {
+    "text": "侠盗结伴闯入深海古墓，夺宝迷局暗藏背叛。",
+    "kind": "剧情",
+    "source": "B站官方电影账号公开简介",
+    "sourceUrl": "https://www.bilibili.com/video/BV1iKub6PEgB",
+    "rating": null
+  },
+  "爱的暂停键": {
+    "text": "婚姻骤然停摆后，一位母亲重新审视自我与亲密。",
+    "kind": "剧情",
+    "source": "英文维基百科公开剧情",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Loveable_(film)",
+    "rating": null
+  },
+  "本杰明巴顿奇事": {
+    "text": "逆龄而生的男人穿越一生，在爱与告别中体会时间。",
+    "kind": "剧情",
+    "source": "Paramount官方剧情",
+    "sourceUrl": "https://www.paramountpictures.com/movies/the-curious-case-of-benjamin-button",
+    "rating": null
+  },
+  "爱尔兰人": {
+    "text": "暮年杀手回望黑帮岁月，忠诚与悔恨缓慢沉降。",
+    "kind": "剧情",
+    "source": "Netflix官方剧情",
+    "sourceUrl": "https://media.netflix.com/en/only-on-netflix/80175798",
+    "rating": null
+  },
+  "你与我": {
+    "text": "校外旅行前的春日里，两位少女在梦境与告白间靠近。",
+    "kind": "剧情",
+    "source": "韩国电影振兴委员会公开剧情",
+    "sourceUrl": "https://www.koreanfilm.or.kr/eng/news/newfilm.jsp?blbdComCd=601011&mode=VIEW&seq=525",
+    "rating": null
+  },
+  "王者归来": {
+    "text": "奥德修斯战后归乡，在创伤与责任间重拾王者身份。",
+    "kind": "剧情",
+    "source": "Bleecker Street官方剧情",
+    "sourceUrl": "https://bleeckerstreetmedia.com/the-return",
+    "rating": null
+  },
+  "我的阳光": {
+    "text": "冰场上的少年少女结成搭档，朦胧心事随冬雪融化。",
+    "kind": "剧情",
+    "source": "日本电影数据库公开剧情",
+    "sourceUrl": "https://jfdb.jp/en/title/10150",
+    "rating": null
+  },
+  "我生活的两个世界": {
+    "text": "聋人家庭长大的青年，在离乡与归来中重新理解母亲。",
+    "kind": "剧情",
+    "source": "GAGA官方剧情",
+    "sourceUrl": "https://www.gaga.co.jp/intls/living-in-two-worlds/",
+    "rating": null
+  },
+  "荆棘天堂": {
+    "text": "爱人离世后，青年为共同经营的果园与尊严奋力争夺。",
+    "kind": "剧情",
+    "source": "GDH官方预告简介",
+    "sourceUrl": "https://www.youtube.com/watch?v=hXOgMsyZxxk",
+    "rating": null
+  },
+  "澎堤池": {
+    "text": "小镇电台发现语言传播疯狂，密闭空间恐惧不断升级。",
+    "kind": "剧情",
+    "source": "B站投稿公开简介",
+    "sourceUrl": "https://www.bilibili.com/video/BV1kkud6WEbU",
     "rating": null
   }
 };
