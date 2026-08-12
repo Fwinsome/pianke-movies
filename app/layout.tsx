@@ -10,8 +10,8 @@ const isUserSite = repositoryName === `${repositoryOwner}.github.io`;
 const assetPrefix = isGitHubPages && repositoryName && !isUserSite
   ? `/${repositoryName}`
   : "";
-const githubPagesUrl = isGitHubPages && repositoryOwner && repositoryName
-  ? `https://${repositoryOwner.toLowerCase()}.github.io${assetPrefix}/`
+const githubPagesOrigin = isGitHubPages && repositoryOwner && repositoryName
+  ? `https://${repositoryOwner.toLowerCase()}.github.io/`
   : undefined;
 
 const geistSans = Geist({
@@ -25,7 +25,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: githubPagesUrl ? new URL(githubPagesUrl) : undefined,
+  metadataBase: githubPagesOrigin ? new URL(githubPagesOrigin) : undefined,
   title: "片刻｜B站公开电影索引",
   description: "从 B 站公开投稿中整理的电影目录，支持搜索、筛选并直达原视频。",
   icons: {
