@@ -5,6 +5,8 @@ import { movies, snapshotDate, uploaderStats, type MovieRecord } from "./data/mo
 import { movieBlurbs, normalizeMovieTitle } from "./data/blurbs";
 import { getMovieAccess, type MovieAccess } from "./data/access";
 
+export const dynamic = "force-static";
+
 const PAGE_SIZE = 36;
 
 const uploaderColors: Record<string, string> = {
